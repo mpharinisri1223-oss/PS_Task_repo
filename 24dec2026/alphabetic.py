@@ -1,5 +1,4 @@
-words = ["banana", "apple", "orange", "grapes"]
-
+words = ["banana", "orange", "grapes","apple"]
 smallest = words[0]
 i = 1
 
@@ -8,4 +7,4 @@ while i < len(words):
         smallest = words[i]
     i = i + 1
 
-print("First alphabetical string:", smallest)
+print(smallest)
