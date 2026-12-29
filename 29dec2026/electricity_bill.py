@@ -1,4 +1,4 @@
-units = [350, 150, 100]
+units = [570,240,380]
 total = 0
 
 for i in range(0,len(units),+1):
